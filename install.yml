@@ -1,0 +1,13 @@
+---
+- hosts: localhost
+  become: yes
+  tasks:
+    - name: Install packages
+      apt:
+        name:
+          - git
+          - docker.io
+          - ansible
+          - openjdk-17-jdk
+        state: present
+        update_cache: yes
